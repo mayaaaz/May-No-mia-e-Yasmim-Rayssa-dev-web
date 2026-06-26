@@ -1,0 +1,12 @@
+<html>
+  <head><title>Editar</title></head>
+  <body>
+    <h1>Editar Estudante</h1>
+    <form method="POST" action="/estudantes/{{estudante.id}}?_method=PUT">
+      <input type="text" name="nome" value="{{estudante.nome}}" required />
+      <input type="number" name="idade" value="{{estudante.idade}}" required />
+      <button>Salvar</button>
+    </form>
+    <a href="/estudantes">Voltar</a>
+  </body>
+</html>
